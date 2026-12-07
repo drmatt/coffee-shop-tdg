@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.thedailygrindmanchester.co.uk/sitemap.xml

@@ -1,0 +1,13 @@
+{
+  "name": "The Daily Grind, Manchester",
+  "short_name": "Daily Grind",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff3e2",
+  "theme_color": "#ff6b35",
+  "icons": [
+    { "src": "assets/img/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "assets/img/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "assets/img/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
