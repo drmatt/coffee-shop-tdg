@@ -202,23 +202,53 @@
         <div class="hero-art" aria-hidden="true">
           <div class="blob blob-1"></div>
           <div class="blob blob-2"></div>
-          <svg class="cup" viewBox="0 0 320 340" focusable="false">
-            <g class="steam" fill="none" stroke="#1e0f08" stroke-width="7" stroke-linecap="round">
-              <path d="M110 92c-18-22 18-34 0-58"/>
-              <path d="M160 86c-18-22 18-34 0-58"/>
-              <path d="M210 92c-18-22 18-34 0-58"/>
+          <svg class="grinder" viewBox="0 0 320 390" focusable="false">
+            <defs>
+              <g id="bean">
+                <ellipse rx="9" ry="12" fill="#6b3a22" stroke="#1e0f08" stroke-width="4"/>
+                <path d="M-2-8q6 8 0 16" fill="none" stroke="#1e0f08" stroke-width="3" stroke-linecap="round"/>
+              </g>
+            </defs>
+            <!-- saucer and cup catching the grounds -->
+            <ellipse cx="160" cy="372" rx="92" ry="12" fill="#b8a4ff" stroke="#1e0f08" stroke-width="6"/>
+            <path d="M206 342c26-4 30 26 2 28" fill="none" stroke="#1e0f08" stroke-width="14" stroke-linecap="round"/>
+            <path d="M206 342c26-4 30 26 2 28" fill="none" stroke="#ff8fc7" stroke-width="4" stroke-linecap="round"/>
+            <path d="M106 332h108l-9 30c-2 7-8 10-15 10h-60c-7 0-13-3-15-10z" fill="#ff8fc7" stroke="#1e0f08" stroke-width="6" stroke-linejoin="round"/>
+            <ellipse cx="160" cy="332" rx="54" ry="8" fill="#6b3a22" stroke="#1e0f08" stroke-width="6"/>
+            <!-- falling grounds -->
+            <g class="grains" fill="#6b3a22">
+              <circle class="grain" cx="154" cy="300" r="4.5"/>
+              <circle class="grain" cx="164" cy="300" r="4"/>
+              <circle class="grain" cx="159" cy="300" r="5"/>
+              <circle class="grain" cx="167" cy="300" r="4"/>
+              <circle class="grain" cx="151" cy="300" r="4"/>
             </g>
-            <ellipse cx="160" cy="300" rx="138" ry="26" fill="#b8a4ff" stroke="#1e0f08" stroke-width="7"/>
-            <path d="M242 160c46-6 58 66 0 76" fill="none" stroke="#1e0f08" stroke-width="22" stroke-linecap="round"/>
-            <path d="M242 160c46-6 58 66 0 76" fill="none" stroke="#ff8fc7" stroke-width="8" stroke-linecap="round"/>
-            <path d="M58 118h204l-20 150c-3 20-18 30-38 30h-88c-20 0-35-10-38-30z" fill="#ff6b35" stroke="#1e0f08" stroke-width="7" stroke-linejoin="round"/>
-            <path d="M66 172h188M62 140h196" stroke="#1e0f08" stroke-width="7"/>
-            <path d="M72 140l4 32h168l4-32z" fill="#d4f25c"/>
-            <path d="M62 140h196M66 172h188" stroke="#1e0f08" stroke-width="7"/>
-            <ellipse cx="160" cy="118" rx="102" ry="16" fill="#6b3a22" stroke="#1e0f08" stroke-width="7"/>
-            <circle cx="128" cy="222" r="9" fill="#1e0f08"/>
-            <circle cx="192" cy="222" r="9" fill="#1e0f08"/>
-            <path d="M136 246c14 14 34 14 48 0" fill="none" stroke="#1e0f08" stroke-width="7" stroke-linecap="round"/>
+            <!-- hopper -->
+            <path d="M86 90l46 62h56l46-62z" fill="#d4f25c" stroke="#1e0f08" stroke-width="7" stroke-linejoin="round"/>
+            <ellipse cx="160" cy="90" rx="74" ry="14" fill="#6b3a22" stroke="#1e0f08" stroke-width="7"/>
+            <use href="#bean" transform="translate(134 86) rotate(-30)"/>
+            <use href="#bean" transform="translate(162 83) rotate(70)"/>
+            <use href="#bean" transform="translate(188 88) rotate(20)"/>
+            <!-- beans dropping in -->
+            <g transform="translate(128 16)"><g class="drop d1"><use href="#bean"/></g></g>
+            <g transform="translate(166 16)"><g class="drop d2"><use href="#bean"/></g></g>
+            <g transform="translate(196 16)"><g class="drop d3"><use href="#bean"/></g></g>
+            <!-- grinder body -->
+            <path d="M142 280h36l-6 18h-24z" fill="#1e0f08"/>
+            <rect x="94" y="148" width="132" height="134" rx="20" fill="#ff6b35" stroke="#1e0f08" stroke-width="7"/>
+            <circle cx="160" cy="203" r="35" fill="#fff3e2" stroke="#1e0f08" stroke-width="7"/>
+            <g class="burr">
+              <circle cx="160" cy="203" r="21" fill="none" stroke="#6b3a22" stroke-width="9" stroke-dasharray="6 5"/>
+              <circle cx="160" cy="203" r="9" fill="#1e0f08"/>
+            </g>
+            <text class="grinder-label" x="160" y="264" text-anchor="middle">DAILY GRIND</text>
+            <!-- crank -->
+            <g class="crank">
+              <path d="M226 200h56" stroke="#1e0f08" stroke-width="14" stroke-linecap="round"/>
+              <path d="M226 200h56" stroke="#d4f25c" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="282" cy="200" r="15" fill="#b8a4ff" stroke="#1e0f08" stroke-width="6"/>
+            </g>
+            <circle cx="226" cy="200" r="11" fill="#1e0f08"/>
           </svg>
           <div class="sticker sticker-spin">
             <svg viewBox="0 0 200 200" focusable="false">

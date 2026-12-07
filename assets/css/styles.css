@@ -259,10 +259,21 @@ main { overflow-x: clip; } /* the tilted ticker must not cause sideways scroll *
 }
 .blob-1 { inset: 6% 4% 8% 6%; background: var(--lilac); box-shadow: var(--shadow-lg); animation: morph 12s ease-in-out infinite; }
 .blob-2 { width: 34%; height: 34%; left: -4%; bottom: 0; background: var(--orange); animation: morph 9s ease-in-out infinite reverse; }
-.cup { position: absolute; inset: 14% 12% 10% 14%; width: 74%; height: auto; animation: bob 4s ease-in-out infinite; }
-.steam path { stroke-dasharray: 80; animation: steam 2.6s ease-in-out infinite; }
-.steam path:nth-child(2) { animation-delay: .4s; }
-.steam path:nth-child(3) { animation-delay: .8s; }
+/* Hand-crank grinder: beans drop in, crank + burr turn, grounds fall into the cup */
+.grinder { position: absolute; top: 5%; left: 15%; width: 70%; height: auto; }
+.grinder-label { font-family: var(--font); font-size: 17px; font-weight: 800; font-stretch: 75%; letter-spacing: .06em; fill: var(--ink); }
+.crank, .burr { transform-box: view-box; animation: crank 2.4s linear infinite; }
+.crank { transform-origin: 226px 200px; }
+.burr  { transform-origin: 160px 203px; }
+.drop  { animation: drop 1.8s cubic-bezier(.5, 0, .9, .6) infinite; }
+.drop use { transform-box: fill-box; transform-origin: center; animation: tumble 1.8s linear infinite; }
+.d2 { animation-delay: -.6s; } .d2 use { animation-delay: -.6s; }
+.d3 { animation-delay: -1.2s; } .d3 use { animation-delay: -1.2s; }
+.grain { animation: sprinkle .9s linear infinite; }
+.grain:nth-child(2) { animation-delay: -.18s; }
+.grain:nth-child(3) { animation-delay: -.36s; }
+.grain:nth-child(4) { animation-delay: -.54s; }
+.grain:nth-child(5) { animation-delay: -.72s; }
 .sticker { position: absolute; width: 34%; right: -2%; top: -2%; filter: drop-shadow(5px 5px 0 var(--ink)); }
 .sticker text { font-family: var(--font); }
 .sticker-spin svg { animation: spin 18s linear infinite; }
@@ -457,11 +468,18 @@ main { overflow-x: clip; } /* the tilted ticker must not cause sideways scroll *
 /* ---------- Animations ---------- */
 @keyframes marquee { to { transform: translateX(-50%); } }
 @keyframes spin { to { transform: rotate(360deg); } }
-@keyframes bob { 50% { transform: translateY(-10px) rotate(-2deg); } }
-@keyframes steam {
-  0%   { stroke-dashoffset: 80; opacity: 0; }
-  40%  { opacity: 1; }
-  100% { stroke-dashoffset: -80; opacity: 0; }
+@keyframes crank { to { transform: rotate(360deg); } }
+@keyframes drop {
+  0%   { transform: translateY(0); opacity: 0; }
+  12%  { opacity: 1; }
+  85%  { opacity: 1; }
+  100% { transform: translateY(70px); opacity: 0; }
+}
+@keyframes tumble { to { transform: rotate(320deg); } }
+@keyframes sprinkle {
+  0%   { transform: translateY(0); opacity: 0; }
+  15%  { opacity: 1; }
+  100% { transform: translateY(32px); opacity: 0; }
 }
 @keyframes morph {
   50% { border-radius: 58% 42% 37% 63% / 55% 61% 39% 45%; }
@@ -483,7 +501,9 @@ main { overflow-x: clip; } /* the tilted ticker must not cause sideways scroll *
   .ticker-track { animation: none; flex-wrap: wrap; flex-shrink: 1; width: 100%; white-space: normal; justify-content: center; padding-inline: 1rem; }
   .ticker-track span:nth-child(n+13) { display: none; }
   .ticker-toggle { display: none; }
-  .steam path { stroke-dasharray: none; opacity: 1; }
+  /* Static illustration: beans and grounds frozen mid-fall */
+  .drop, .drop use, .grain, .crank, .burr { animation: none !important; }
+  .grain:nth-child(odd) { transform: translateY(14px); }
 }
 
 /* Windows high contrast / forced colours */
