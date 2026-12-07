@@ -6,10 +6,10 @@
 
   <!-- Primary SEO -->
   <title>The Daily Grind | Independent Coffee Shop in Manchester</title>
-  <meta name="description" content="The Daily Grind is an independent coffee shop in Manchester's Northern Quarter. Espresso, flat whites, pour-over, cold brew, Turkish, Vietnamese and every coffee in between, ground fresh daily.">
+  <meta name="description" content="Independent coffee shop in Manchester's Northern Quarter serving every type of coffee, ground fresh daily. This Christmas: free syrup in any drink!">
   <link rel="canonical" href="https://drmatt.github.io/coffee-shop-tdg/">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#ff6b35">
+  <meta name="theme-color" content="#f2463c">
 
   <!-- Local SEO -->
   <meta name="geo.region" content="GB-MAN">
@@ -22,7 +22,7 @@
   <meta property="og:locale" content="en_GB">
   <meta property="og:site_name" content="The Daily Grind">
   <meta property="og:title" content="The Daily Grind | Independent Coffee Shop in Manchester">
-  <meta property="og:description" content="Every coffee, ground fresh daily, in the heart of Manchester's Northern Quarter.">
+  <meta property="og:description" content="Every coffee, ground fresh daily, in the heart of Manchester's Northern Quarter. This Christmas: free syrup in any drink!">
   <meta property="og:url" content="https://drmatt.github.io/coffee-shop-tdg/">
   <meta property="og:image" content="https://drmatt.github.io/coffee-shop-tdg/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -41,6 +41,9 @@
   <script>document.documentElement.classList.add("js");</script>
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/main.js" defer></script>
+  <!-- CHRISTMAS: festive theme. Remove these two lines (and the CHRISTMAS blocks below) to switch it off. -->
+  <link rel="stylesheet" href="assets/css/christmas.css">
+  <script src="assets/js/christmas.js" defer></script>
 
   <!-- Structured data: tells Google this is a local coffee shop -->
   <script type="application/ld+json">
@@ -62,6 +65,15 @@
         "paymentAccepted": "Cash, Credit Card, Debit Card, Contactless",
         "servesCuisine": ["Coffee", "Cafe"],
         "hasMenu": "https://drmatt.github.io/coffee-shop-tdg/#menu",
+        "makesOffer": {
+          "@type": "Offer",
+          "name": "Free syrup in any drink this Christmas",
+          "description": "Add vanilla, caramel or hazelnut syrup to any drink for free over the festive season.",
+          "url": "https://drmatt.github.io/coffee-shop-tdg/#christmas",
+          "price": "0.00",
+          "priceCurrency": "GBP",
+          "itemOffered": { "@type": "Product", "name": "Coffee syrup: vanilla, caramel or hazelnut" }
+        },
         "acceptsReservations": false,
         "address": {
           "@type": "PostalAddress",
@@ -153,6 +165,13 @@
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
+  <!-- CHRISTMAS: promo bar -->
+  <aside class="promo-bar" aria-label="Christmas offer">
+    <p><span aria-hidden="true">🎁</span> <strong>Merry Grindmas!</strong> Free syrup in any drink this Christmas. <a href="#christmas">Find out more</a></p>
+    <button class="snow-toggle" type="button" aria-pressed="true" data-snow-toggle hidden>Let it snow</button>
+  </aside>
+  <!-- /CHRISTMAS -->
+
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="logo" href="./" aria-label="The Daily Grind, home">
@@ -210,11 +229,19 @@
               </g>
             </defs>
             <!-- saucer and cup catching the grounds -->
-            <ellipse cx="160" cy="372" rx="92" ry="12" fill="#b8a4ff" stroke="#1e0f08" stroke-width="6"/>
+            <ellipse cx="160" cy="372" rx="92" ry="12" style="fill:var(--lilac)" stroke="#1e0f08" stroke-width="6"/>
             <path d="M206 342c26-4 30 26 2 28" fill="none" stroke="#1e0f08" stroke-width="14" stroke-linecap="round"/>
-            <path d="M206 342c26-4 30 26 2 28" fill="none" stroke="#ff8fc7" stroke-width="4" stroke-linecap="round"/>
-            <path d="M106 332h108l-9 30c-2 7-8 10-15 10h-60c-7 0-13-3-15-10z" fill="#ff8fc7" stroke="#1e0f08" stroke-width="6" stroke-linejoin="round"/>
+            <path d="M206 342c26-4 30 26 2 28" fill="none" style="stroke:var(--pink)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M106 332h108l-9 30c-2 7-8 10-15 10h-60c-7 0-13-3-15-10z" style="fill:var(--pink)" stroke="#1e0f08" stroke-width="6" stroke-linejoin="round"/>
             <ellipse cx="160" cy="332" rx="54" ry="8" fill="#6b3a22" stroke="#1e0f08" stroke-width="6"/>
+            <!-- CHRISTMAS: holly -->
+            <g stroke="#1e0f08" stroke-width="3">
+              <ellipse cx="134" cy="352" rx="11" ry="5.5" transform="rotate(-25 134 352)" fill="#2bb36a"/>
+              <ellipse cx="156" cy="352" rx="11" ry="5.5" transform="rotate(25 156 352)" fill="#2bb36a"/>
+              <circle cx="143" cy="347" r="4.5" fill="#f2463c"/>
+              <circle cx="149" cy="354" r="4.5" fill="#f2463c"/>
+            </g>
+            <!-- /CHRISTMAS -->
             <!-- falling grounds -->
             <g class="grains" fill="#6b3a22">
               <circle class="grain" cx="154" cy="300" r="4.5"/>
@@ -224,7 +251,7 @@
               <circle class="grain" cx="151" cy="300" r="4"/>
             </g>
             <!-- hopper -->
-            <path d="M86 90l46 62h56l46-62z" fill="#d4f25c" stroke="#1e0f08" stroke-width="7" stroke-linejoin="round"/>
+            <path d="M86 90l46 62h56l46-62z" style="fill:var(--lime)" stroke="#1e0f08" stroke-width="7" stroke-linejoin="round"/>
             <ellipse cx="160" cy="90" rx="74" ry="14" fill="#6b3a22" stroke="#1e0f08" stroke-width="7"/>
             <use href="#bean" transform="translate(134 86) rotate(-30)"/>
             <use href="#bean" transform="translate(162 83) rotate(70)"/>
@@ -235,8 +262,16 @@
             <g transform="translate(196 16)"><g class="drop d3"><use href="#bean"/></g></g>
             <!-- grinder body -->
             <path d="M142 280h36l-6 18h-24z" fill="#1e0f08"/>
-            <rect x="94" y="148" width="132" height="134" rx="20" fill="#ff6b35" stroke="#1e0f08" stroke-width="7"/>
+            <rect x="94" y="148" width="132" height="134" rx="20" style="fill:var(--orange)" stroke="#1e0f08" stroke-width="7"/>
             <circle cx="160" cy="203" r="35" fill="#fff3e2" stroke="#1e0f08" stroke-width="7"/>
+            <!-- CHRISTMAS: wreath -->
+            <g class="wreath">
+              <circle cx="160" cy="203" r="41" fill="none" stroke="#1e0f08" stroke-width="12"/>
+              <circle cx="160" cy="203" r="41" fill="none" stroke="#2bb36a" stroke-width="6" stroke-dasharray="6 3"/>
+              <path d="M160 244l-14-8v14zM160 244l14-8v14z" fill="#f2463c" stroke="#1e0f08" stroke-width="3" stroke-linejoin="round"/>
+              <circle cx="160" cy="244" r="4.5" fill="#f2463c" stroke="#1e0f08" stroke-width="3"/>
+            </g>
+            <!-- /CHRISTMAS -->
             <g class="burr">
               <circle cx="160" cy="203" r="21" fill="none" stroke="#6b3a22" stroke-width="9" stroke-dasharray="6 5"/>
               <circle cx="160" cy="203" r="9" fill="#1e0f08"/>
@@ -245,17 +280,17 @@
             <!-- crank -->
             <g class="crank">
               <path d="M226 200h56" stroke="#1e0f08" stroke-width="14" stroke-linecap="round"/>
-              <path d="M226 200h56" stroke="#d4f25c" stroke-width="4" stroke-linecap="round"/>
-              <circle cx="282" cy="200" r="15" fill="#b8a4ff" stroke="#1e0f08" stroke-width="6"/>
+              <path d="M226 200h56" style="stroke:var(--lime)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="282" cy="200" r="15" style="fill:var(--lilac)" stroke="#1e0f08" stroke-width="6"/>
             </g>
             <circle cx="226" cy="200" r="11" fill="#1e0f08"/>
           </svg>
           <div class="sticker sticker-spin">
             <svg viewBox="0 0 200 200" focusable="false">
               <defs><path id="circle-text" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0"/></defs>
-              <circle cx="100" cy="100" r="96" fill="#d4f25c" stroke="#1e0f08" stroke-width="6"/>
-              <text font-size="17" font-weight="800" letter-spacing="2.5" fill="#1e0f08"><textPath href="#circle-text">GROUND FRESH • MANCHESTER • DAILY •</textPath></text>
-              <text x="100" y="114" text-anchor="middle" font-size="44">☕</text>
+              <circle cx="100" cy="100" r="96" fill="#d4f25c" style="fill:var(--pink)" stroke="#1e0f08" stroke-width="6"/>
+              <text font-size="17" font-weight="800" letter-spacing="2.5" fill="#1e0f08"><textPath href="#circle-text" textLength="440" lengthAdjust="spacing">MERRY GRINDMAS • FREE SYRUP •</textPath></text>
+              <text x="100" y="114" text-anchor="middle" font-size="44">🎄</text>
             </svg>
           </div>
         </div>
@@ -265,8 +300,8 @@
     <!-- ========== TICKER ========== -->
     <div class="ticker" data-ticker>
       <div class="ticker-track" aria-hidden="true">
-        <span>Espresso</span><span>Flat white</span><span>Cortado</span><span>Cold brew</span><span>V60</span><span>Cappuccino</span><span>Turkish</span><span>Mocha</span><span>Nitro</span><span>Affogato</span><span>Piccolo</span><span>AeroPress</span>
-        <span>Espresso</span><span>Flat white</span><span>Cortado</span><span>Cold brew</span><span>V60</span><span>Cappuccino</span><span>Turkish</span><span>Mocha</span><span>Nitro</span><span>Affogato</span><span>Piccolo</span><span>AeroPress</span>
+        <span>Espresso</span><span>Flat white</span><span>Cortado</span><span>Cold brew</span><span>V60</span><span>Cappuccino</span><span>Turkish</span><span>Mocha</span><span>Nitro</span><span>Affogato</span><span>Piccolo</span><span>AeroPress</span><span>Free syrups</span><span>Merry Grindmas</span>
+        <span>Espresso</span><span>Flat white</span><span>Cortado</span><span>Cold brew</span><span>V60</span><span>Cappuccino</span><span>Turkish</span><span>Mocha</span><span>Nitro</span><span>Affogato</span><span>Piccolo</span><span>AeroPress</span><span>Free syrups</span><span>Merry Grindmas</span>
       </div>
       <button class="ticker-toggle" type="button" aria-pressed="false" data-ticker-toggle>
         <span class="visually-hidden">Pause scrolling banner</span>
@@ -274,6 +309,48 @@
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="icon-play"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>
       </button>
     </div>
+
+    <!-- ========== CHRISTMAS PROMO ========== -->
+    <!-- CHRISTMAS: promo section -->
+    <section id="christmas" class="section xmas" aria-labelledby="xmas-title">
+      <div class="wrap xmas-inner">
+        <div class="xmas-copy">
+          <p class="eyebrow">Christmas at The Daily Grind</p>
+          <h2 id="xmas-title" class="section-title">Merry Grindmas!<span class="xmas-sub">Free syrup in any drink</span></h2>
+          <p class="section-lede">Our Christmas present to you: add vanilla, caramel or hazelnut syrup to any coffee, hot chocolate or chai, on us, all festive season. Just ask at the counter.</p>
+          <div class="hero-ctas">
+            <a class="btn" href="#menu">Pick your drink</a>
+            <a class="btn btn-outline" href="#visit">Find us</a>
+          </div>
+        </div>
+        <div class="baubles" aria-hidden="true">
+          <svg viewBox="0 0 360 330" focusable="false">
+            <g class="bauble b1">
+              <path d="M70 0v96" stroke="#fff3e2" stroke-width="4"/>
+              <rect x="58" y="92" width="24" height="18" rx="4" fill="#ffc83d" stroke="#1e0f08" stroke-width="5"/>
+              <circle cx="70" cy="160" r="52" fill="#f2463c" stroke="#1e0f08" stroke-width="6"/>
+              <path d="M24 150q46 22 92 0" fill="none" stroke="#fff3e2" stroke-width="7"/>
+              <path d="M22 170q48 22 96 0" fill="none" stroke="#1e0f08" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round"/>
+            </g>
+            <g class="bauble b2">
+              <path d="M180 0v150" stroke="#fff3e2" stroke-width="4"/>
+              <rect x="166" y="146" width="28" height="20" rx="4" fill="#ffc83d" stroke="#1e0f08" stroke-width="5"/>
+              <circle cx="180" cy="236" r="72" fill="#ffc83d" stroke="#1e0f08" stroke-width="6"/>
+              <text x="180" y="228" text-anchor="middle" class="bauble-text">FREE</text>
+              <text x="180" y="262" text-anchor="middle" class="bauble-text">SYRUP</text>
+            </g>
+            <g class="bauble b3">
+              <path d="M290 0v70" stroke="#fff3e2" stroke-width="4"/>
+              <rect x="278" y="66" width="24" height="18" rx="4" fill="#ffc83d" stroke="#1e0f08" stroke-width="5"/>
+              <circle cx="290" cy="130" r="48" fill="#3ccf7a" stroke="#1e0f08" stroke-width="6"/>
+              <path d="M246 132l11-11 11 11 11-11 11 11 11-11 11 11 11-11 11 11" fill="none" stroke="#ffc83d" stroke-width="7" stroke-linejoin="round"/>
+              <circle cx="276" cy="108" r="4" fill="#fff3e2"/><circle cx="304" cy="156" r="4" fill="#fff3e2"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <!-- /CHRISTMAS -->
 
     <!-- ========== WHY US ========== -->
     <section class="section why" aria-labelledby="why-title">
@@ -395,7 +472,8 @@
             <li>Oat, soy, almond, coconut or dairy milk</li>
             <li>Decaf on everything</li>
             <li>Extra shot 60p</li>
-            <li>Vanilla, caramel or hazelnut syrup 50p</li>
+            <!-- CHRISTMAS: normally "<li>Vanilla, caramel or hazelnut syrup 50p</li>" -->
+            <li class="is-free">Vanilla, caramel or hazelnut syrup: <strong>free this Christmas</strong> (usually 50p)</li>
             <li>Bring your own cup: 25p off</li>
           </ul>
         </div>
@@ -485,7 +563,7 @@
                 <tr data-days="0"><th scope="row">Sunday</th><td><time datetime="09:00">9am</time> to <time datetime="16:00">4pm</time></td></tr>
               </tbody>
             </table>
-            <p class="small">Bank holiday hours may vary. Check our socials.</p>
+            <p class="small">Christmas, New Year and bank holiday hours may vary. Check our socials.</p>
           </div>
 
           <div class="card bg-pink visit-card">

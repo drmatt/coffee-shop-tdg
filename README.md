@@ -19,6 +19,18 @@ To turn it on (one time only): **Settings → Pages → Build and deployment →
 
 Note: search engines only read `robots.txt` at the root of a domain, so it only takes effect once you're on your own domain. Until then, submit `sitemap.xml` directly in Google Search Console.
 
+## 🎄 Christmas theme ("Merry Grindmas")
+
+The site currently has a festive theme promoting **free syrup in any drink**. It includes a red, green and gold palette, snowfall with an on/off button, fairy lights, a Santa hat on the logo, a wreath and holly on the grinder, a promo bar and a promo section.
+
+**To switch it off after Christmas**, in `index.html`:
+1. Delete the two lines under `<!-- CHRISTMAS: festive theme -->` in the `<head>` (they load `christmas.css` and `christmas.js`).
+2. Delete everything between each `<!-- CHRISTMAS ... -->` and `<!-- /CHRISTMAS -->` pair (promo bar, promo section, wreath, holly).
+3. Put back the normal syrup price (the original line is in the comment above it) and the sticker text (`GROUND FRESH • MANCHESTER • DAILY •` with ☕, without `textLength`).
+4. Remove `makesOffer` from the JSON-LD, the free-syrup sentence from the two meta descriptions, the "Free syrups" / "Merry Grindmas" ticker words, and set `theme-color` back to `#ff6b35`.
+
+Or just ask Claude to "remove the Christmas theme".
+
 ## Run it locally
 
 ```bash
