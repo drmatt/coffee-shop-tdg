@@ -4,6 +4,21 @@ Website for **The Daily Grind**, an independent coffee shop in Manchester.
 
 It is a static site of plain HTML, CSS and a small amount of JavaScript. There's no build step and no framework, so it loads fast and you can host it anywhere: Netlify, Cloudflare Pages, GitHub Pages or any web host.
 
+## Live site (GitHub Pages)
+
+**https://drmatt.github.io/coffee-shop-tdg/**
+
+GitHub Pages serves the site straight from the `ccr-8607172d-8bg89a` branch (repository root). Every push to that branch redeploys it within a minute or two. A `.nojekyll` file tells GitHub to serve the files as they are.
+
+To turn it on (one time only): **Settings → Pages → Build and deployment → Source: "Deploy from a branch" → Branch: `ccr-8607172d-8bg89a`, folder `/ (root)` → Save.**
+
+### Moving to your own domain later
+1. Add the domain under Settings → Pages → Custom domain and follow GitHub's DNS instructions.
+2. Search and replace `https://drmatt.github.io/coffee-shop-tdg/` with your domain everywhere (`index.html`, `robots.txt`, `sitemap.xml`).
+3. In `404.html`, change the `/coffee-shop-tdg/` paths to `/`.
+
+Note: search engines only read `robots.txt` at the root of a domain, so it only takes effect once you're on your own domain. Until then, submit `sitemap.xml` directly in Google Search Console.
+
 ## Run it locally
 
 ```bash
@@ -29,7 +44,7 @@ The business details below are **placeholders**. Search and replace them everywh
 
 | Placeholder | Where |
 | --- | --- |
-| Domain `www.thedailygrindmanchester.co.uk` | canonical, Open Graph, JSON-LD, robots, sitemap |
+| Site URL, currently `https://drmatt.github.io/coffee-shop-tdg/` (see "Moving to your own domain" above) | canonical, Open Graph, JSON-LD, robots, sitemap |
 | Address `1 Grind Lane, Northern Quarter, Manchester M4 1AA` | Visit section, footer, JSON-LD |
 | Map coordinates `53.4839, -2.2367` | `geo` meta tags and JSON-LD |
 | Phone `0161 496 0123` (an Ofcom fictional number) | FAQ, contact card, JSON-LD |

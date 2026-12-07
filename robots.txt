@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.thedailygrindmanchester.co.uk/sitemap.xml
+Sitemap: https://drmatt.github.io/coffee-shop-tdg/sitemap.xml
